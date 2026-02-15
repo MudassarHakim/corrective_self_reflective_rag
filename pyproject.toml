@@ -5,7 +5,7 @@ description = "Corrective RAG + Self-Reflective RAG Implementation"
 readme = "README.md"
 requires-python = ">=3.12"
 authors = [
-    { name = "Your Name", email = "you@example.com" }
+    { name = "Mudassar Hakim", email = "mudassar.hakim@gmail.com" }
 ]
 keywords = ["rag", "crag", "self-reflective", "fastapi", "qdrant", "openai"]
 classifiers = [
